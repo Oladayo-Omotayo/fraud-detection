@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="150" viewBox="0 0 980 150" role="img" aria-label="Workflow: transactions, check data, split, train models, choose alert threshold, test, business decision">
+  <style>
+    .box { fill: #eef3fa; stroke: #4C72B0; stroke-width: 1.5; rx: 10; }
+    .hot { fill: #fbeeee; stroke: #C44E52; stroke-width: 1.5; rx: 10; }
+    .t { font-family: sans-serif; font-size: 13px; font-weight: bold; fill: #1a1a1a; text-anchor: middle; }
+    .s { font-family: sans-serif; font-size: 11px; fill: #444; text-anchor: middle; }
+    .a { stroke: #555; stroke-width: 1.8; fill: none; marker-end: url(#arr); }
+  </style>
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#555"/></marker></defs>
+  <rect class="box" x="5"   y="35" width="125" height="80" rx="10"/>
+  <text class="t" x="67"  y="68">1. Transactions</text>
+  <text class="s" x="67"  y="88">284,807 payments</text>
+  <text class="s" x="67"  y="103">492 fraud (0.17%)</text>
+  <path class="a" d="M132 75 H152"/>
+  <rect class="box" x="155" y="35" width="125" height="80" rx="10"/>
+  <text class="t" x="217" y="68">2. Check the data</text>
+  <text class="s" x="217" y="88">amounts, gaps,</text>
+  <text class="s" x="217" y="103">duplicates</text>
+  <path class="a" d="M282 75 H302"/>
+  <rect class="box" x="305" y="35" width="125" height="80" rx="10"/>
+  <text class="t" x="367" y="68">3. Split fairly</text>
+  <text class="s" x="367" y="88">train / tune / test</text>
+  <text class="s" x="367" y="103">fraud rate kept equal</text>
+  <path class="a" d="M432 75 H452"/>
+  <rect class="box" x="455" y="35" width="125" height="80" rx="10"/>
+  <text class="t" x="517" y="68">4. Train 4 models</text>
+  <text class="s" x="517" y="88">simple to advanced,</text>
+  <text class="s" x="517" y="103">plus anomaly detector</text>
+  <path class="a" d="M582 75 H602"/>
+  <rect class="hot" x="605" y="35" width="125" height="80" rx="10"/>
+  <text class="t" x="667" y="68">5. Set alert level</text>
+  <text class="s" x="667" y="88">chosen on tuning set:</text>
+  <text class="s" x="667" y="103">catch fraud, limit</text>
+  <text class="s" x="667" y="116">false alarms</text>
+  <path class="a" d="M732 75 H752"/>
+  <rect class="box" x="755" y="35" width="105" height="80" rx="10"/>
+  <text class="t" x="807" y="68">6. Final test</text>
+  <text class="s" x="807" y="88">unseen payments,</text>
+  <text class="s" x="807" y="103">tested once</text>
+  <path class="a" d="M862 75 H882"/>
+  <rect class="hot" x="885" y="35" width="90" height="80" rx="10"/>
+  <text class="t" x="930" y="62">7. Decide</text>
+  <text class="s" x="930" y="82">alert level set</text>
+  <text class="s" x="930" y="97">by cost of a</text>
+  <text class="s" x="930" y="112">missed fraud</text>
+</svg>

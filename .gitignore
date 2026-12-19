@@ -1,0 +1,17 @@
+# Downloaded data (fetched by src/download_data.py) -- never commit
+data/
+*.csv
+*.arff
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model artefacts / local outputs
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+.DS_Store
